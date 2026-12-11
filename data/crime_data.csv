@@ -1,0 +1,1021 @@
+incident_id,date,hour,district,crime_type,severity,victim_age,victim_gender,weapon_used,response_time_min,arrest_made
+1,2023-02-02,11,West,Fraud,4,44,Female,None,7.1,0
+2,2023-10-10,11,South,Vehicle Theft,2,51,Male,None,9.7,1
+3,2023-08-27,18,North,Drug Offence,2,27,Female,None,6.6,0
+4,2023-06-10,12,Central,Assault,3,46,,Knife,2.8,0
+5,2023-06-08,15,West,Robbery,4,52,Female,Knife,22.8,1
+6,2023-11-10,14,Central,Fraud,3,16,Female,None,14.8,0
+7,2023-02-01,16,East,Burglary,1,42,,None,30.0,1
+8,2023-09-12,23,North,Vehicle Theft,1,46,Female,None,8.7,0
+9,2023-03-15,23,Central,Assault,1,,Male,Blunt Object,12.7,0
+10,2023-02-04,19,East,Theft,1,18,Male,None,10.6,0
+11,2023-07-12,16,Central,Theft,3,46,Male,None,16.6,0
+12,2023-12-23,16,South,Vehicle Theft,4,18,,None,8.7,0
+13,2023-09-26,21,Central,Theft,3,32,Female,None,22.9,0
+14,2023-10-05,23,East,Burglary,1,33,Female,None,6.7,0
+15,2023-09-19,14,East,Burglary,3,43,Female,None,9.6,0
+16,2023-10-14,19,East,Theft,3,26,Male,None,7.0,1
+17,2023-07-07,7,Central,Burglary,5,25,Female,None,13.6,0
+18,2023-02-16,20,East,Fraud,1,35,Male,None,16.3,1
+19,2023-11-03,23,West,Theft,2,47,Female,None,6.1,1
+20,2023-06-14,17,Central,Vehicle Theft,5,unknown,Other,None,12.3,1
+21,2023-07-02,23,Central,Vehicle Theft,3,16,Male,None,24.3,1
+22,2023-05-16,14,East,Assault,3,38,Male,None,27.6,1
+23,2023-03-08,20,Central,Theft,3,20,Male,None,21.2,0
+24,2023-12-05,19,South,Vandalism,3,47,Male,None,3.5,0
+25,2023-10-13,18,East,Theft,4,22,Male,None,15.5,1
+26,2023-08-24,18,Central,Burglary,2,25,Male,None,25.6,0
+27,2023-05-27,20,South,Drug Offence,4,26,Male,None,11.7,1
+28,2023-10-28,23,SOUTH,Drug Offence,1,33,Male,None,7.7,1
+29,2023-07-19,23,NORTH,Fraud,3,38,Male,None,24.7,0
+30,2023-06-11,19,West,Burglary,3,40,Female,None,,0
+31,2023-06-14,23,Central,Vandalism,2,34,Male,None,14.7,0
+32,2023-03-24,15,North,Vandalism,3,17,Female,None,7.7,0
+33,2023-02-03,23,East,Assault,2,43,Male,Knife,5.7,0
+34,2023-07-22,14,Central,Vandalism,2,33,Male,None,17.4,1
+35,2023-11-21,23,East,Theft,2,unknown,Male,None,10.7,0
+36,2023-01-24,23,Central,Theft,2,25,Female,None,14.3,0
+37,2023-11-10,18,South,Robbery,3,16,Male,Firearm,13.5,1
+38,2023-10-30,6,Central,Theft,2,34,Female,None,9.4,0
+39,2023-04-12,16,South,Theft,4,51,Male,None,5.5,1
+40,2023-08-19,23,East,Vehicle Theft,2,36,Other,None,11.8,0
+41,2023-03-02,22,East,Drug Offence,2,31,Male,None,15.8,1
+42,2023-10-04,20,West,Robbery,2,23,Male,Firearm,16.2,0
+43,2023-09-13,23,South,Vehicle Theft,4,57,Female,None,10.3,0
+44,2023-05-10,22,East,Drug Offence,3,21,Male,None,26.2,0
+45,2023-01-25,23,South,Theft,3,,Male,None,8.1,0
+46,2023-12-21,23,West,Assault,3,41,Female,Knife,3.0,0
+47,2023-06-12,23,South,Assault,1,16,Male,Firearm,23.3,1
+48,2023-11-22,21,West,Theft,3,51,Male,None,15.6,1
+49,2023-09-05,23,Central,Fraud,5,42,Male,None,11.9,0
+50,2023-10-12,17,South,Assault,3,46,Male,Knife,18.5,0
+51,2023-10-05,15,East,Assault,3,41,Female,Blunt Object,13.1,1
+52,2023-03-13,23,Central,Theft,3,32,Female,None,6.6,1
+53,2023-05-13,20,Central,Theft,4,20,Female,None,7.8,0
+54,2023-06-20,23,West,Vehicle Theft,1,32,Male,None,12.7,0
+55,2023-07-01,20,North,Theft,1,21,Female,None,11.1,1
+56,2023-01-16,15,Central,Theft,3,40,Female,None,23.1,0
+57,2023-07-19,19,North,Burglary,2,44,Male,None,10.8,0
+58,2023-02-26,23,North,Assault,4,53,Female,Knife,10.5,1
+59,2023-09-29,22,South,Robbery,2,39,Female,None,9.8,0
+60,2023-09-07,9,West,Assault,1,46,Female,None,9.3,1
+61,2023-12-03,18,West,Theft,1,30,Male,None,9.5,0
+62,2023-09-29,23,South,Theft,1,28,Male,None,7.2,1
+63,2023-05-14,18,East,Vehicle Theft,3,40,Female,None,15.9,1
+64,2023-12-20,8,North,Vandalism,3,,Female,None,13.7,1
+65,2023-05-30,23,West,Vandalism,2,37,Male,None,13.4,1
+66,2023-04-29,23,Central,Vandalism,4,20,Male,None,5.9,1
+67,2023-11-27,19,Central,Fraud,4,23,Female,None,17.8,0
+68,2023-05-16,17,West,Theft,3,42,Male,None,18.6,1
+69,2023-01-28,23,West,Burglary,1,46,Male,None,29.3,1
+70,2023-06-21,16,North,Robbery,3,21,Female,Knife,18.1,0
+71,2023-10-18,23,South,Burglary,3,43,Male,None,32.2,0
+72,2023-03-11,22,North,Vehicle Theft,3,27,Male,None,10.2,0
+73,2023-06-18,20,North,Assault,4,34,Male,Firearm,30.1,0
+74,2023-02-17,20,North,Fraud,2,52,Female,None,18.4,1
+75,2023-09-08,18,Central,Vehicle Theft,5,44,Male,None,,0
+76,2023-06-23,23,South,Assault,2,unknown,Female,None,13.2,0
+77,2023-05-01,14,North,Vehicle Theft,4,59,Other,None,11.8,0
+78,2023-03-24,9,South,Robbery,1,25,Female,Blunt Object,10.6,0
+79,2023-07-26,23,Central,Vehicle Theft,2,21,Female,None,30.6,1
+80,2023-09-02,23,West,Burglary,4,25,,None,13.0,0
+81,2023-12-10,22,South,Assault,3,31,Male,Knife,18.6,0
+82,2023-06-09,21,West,Robbery,4,16,Female,Blunt Object,20.6,0
+83,2023-02-28,17,Central,Theft,3,31,Female,None,20.4,1
+84,2023-10-31,23,South,Assault,3,27,Female,Knife,15.9,1
+85,2023-08-18,19,East,Drug Offence,4,44,Male,None,29.8,0
+86,2023-09-13,16,North,Vandalism,3,39,Male,None,17.9,0
+87,2023-02-05,17,Central,Theft,1,26,Female,None,10.5,0
+88,2023-04-25,23,Central,Burglary,2,42,Male,None,12.1,0
+89,2023-10-08,9,Central,Theft,3,43,Female,None,6.1,1
+90,2023-10-31,22,North,Theft,3,24,Male,None,16.8,0
+91,2023-06-08,9,North,Drug Offence,1,28,Female,None,19.3,0
+92,2023-10-21,18,Central,Assault,2,16,Female,Knife,20.1,0
+93,2023-11-04,16,South,Burglary,2,20,Male,None,18.4,0
+94,2023-05-22,6,Central,Vandalism,2,24,Male,None,13.2,0
+95,2023-11-24,21,North,Theft,1,35,Female,None,14.5,0
+96,2023-04-16,17,East,Burglary,2,22,Male,None,14.5,0
+97,2023-03-29,6,Central,Vandalism,2,27,Male,None,23.1,0
+98,2023-09-07,23,Central,Vandalism,4,18,Female,None,4.8,0
+99,2023-08-21,23,Central,Drug Offence,4,36,Male,None,11.4,1
+100,2023-02-21,23,Central,Vandalism,3,40,Female,None,8.4,0
+101,2023-10-31,21,North,Assault,2,39,Male,Blunt Object,35.6,0
+102,2023-03-14,19,Central,Fraud,3,34,Male,None,,0
+103,2023-10-21,23,Central,Vehicle Theft,2,16,Female,None,11.7,1
+104,2023-01-03,23,West,Fraud,2,26,Male,None,6.8,1
+105,2023-10-18,23,West,Drug Offence,2,29,Male,None,7.8,1
+106,2023-10-15,13,Central,Fraud,2,29,Female,None,23.0,0
+107,2023-10-12,20,North,Vehicle Theft,2,35,Female,None,6.0,1
+108,2023-08-31,22,North,Theft,3,53,Female,None,14.6,0
+109,2023-06-22,8,East,Fraud,4,45,,None,21.2,1
+110,2023-09-15,22,East,Assault,1,21,Male,None,7.4,1
+111,2023-04-12,23,Central,Robbery,3,,Male,Knife,14.5,0
+112,2023-10-12,23,Central,Vandalism,3,42,Female,None,11.8,0
+113,2023-07-22,23,North,Drug Offence,3,24,Female,None,11.0,0
+114,2023-06-17,20,West,Drug Offence,3,,,None,,0
+115,2023-07-04,19,West,Burglary,1,32,Male,None,22.0,1
+116,2023-07-27,21,Central,Fraud,1,16,Male,None,27.9,0
+117,2023-01-14,14,South,Fraud,3,40,Male,None,12.7,1
+118,2023-02-21,13,Central,Burglary,4,37,Female,None,17.3,1
+119,2023-03-31,23,East,Theft,1,31,Female,None,14.7,0
+120,2023-02-11,23,West,Theft,3,34,Male,None,5.2,0
+121,2023-06-10,13,North,Fraud,4,25,Male,None,12.5,0
+122,2023-09-01,23,Central,Assault,3,42,Male,Firearm,4.6,1
+123,2023-08-27,18,South,Drug Offence,3,33,Male,None,11.3,0
+124,2023-06-21,21,North,Assault,2,36,Female,Knife,14.3,0
+125,2023-11-09,22,East,Drug Offence,3,39,Female,None,20.3,0
+126,2023-07-26,23,North,Assault,1,19,Male,None,16.6,1
+127,2023-01-29,19,West,Fraud,1,22,Female,None,22.3,0
+128,2023-10-07,23,Central,Theft,4,16,Other,None,9.2,0
+129,2023-07-29,21,Central,Robbery,2,41,Male,Knife,,1
+130,2023-08-20,23,North,Fraud,2,18,Male,None,27.9,0
+131,2023-07-26,14,Central,Drug Offence,1,36,Male,None,4.5,0
+132,2023-07-22,23,North,Vehicle Theft,1,39,Male,None,,0
+133,2023-02-03,22,South,Theft,3,42,Female,None,14.2,0
+134,2023-07-24,23,Central,Assault,2,18,Female,Blunt Object,10.8,0
+135,2023-10-18,9,Central,Theft,3,33,Male,None,11.7,0
+136,2023-04-21,14,Central,Theft,3,56,Male,None,16.5,0
+137,2023-08-09,23,Central,Vandalism,3,56,Female,None,22.7,0
+138,2023-01-12,21,West,Fraud,3,,Male,None,9.0,0
+139,2023-05-07,8,West,Fraud,5,38,Female,None,,0
+140,2023-06-09,23,Central,Vehicle Theft,2,21,Female,None,10.0,0
+141,2023-12-25,16,East,Fraud,3,43,,None,38.0,1
+142,2023-03-20,23,East,Fraud,4,32,Female,None,26.3,1
+143,2023-04-11,18,West,Theft,4,41,Female,None,10.5,0
+144,2023-05-30,20,North,Theft,1,26,Female,None,6.9,1
+145,2023-12-29,23,North,Vandalism,2,32,Male,None,10.4,1
+146,2023-11-08,14,North,Vehicle Theft,4,36,Male,None,9.6,0
+147,2023-01-13,13,West,Theft,3,37,Male,None,19.1,1
+148,2023-03-27,18,East,Robbery,3,40,Male,Knife,4.5,1
+149,2023-10-27,23,North,Vandalism,3,26,Male,None,5.8,0
+150,2023-01-22,11,Central,Theft,2,17,Male,None,18.9,0
+151,2023-11-09,9,East,Assault,3,55,Male,None,9.4,0
+152,2023-04-13,23,West,Vehicle Theft,3,66,Male,None,11.4,0
+153,2023-12-01,15,North,Vandalism,3,40,Male,None,21.1,1
+154,2023-04-18,17,South,Theft,3,17,Female,None,23.2,0
+155,2023-06-08,8,North,Vehicle Theft,2,24,Female,None,25.7,0
+156,2023-08-30,15,North,Burglary,3,41,Female,None,20.3,0
+157,2023-02-16,19,South,Vehicle Theft,5,51,Female,None,,1
+158,2023-07-23,23,East,Burglary,1,18,Female,None,12.5,0
+159,2023-07-04,14,West,Vandalism,3,32,Female,None,11.7,1
+160,2023-10-14,23,North,Assault,2,37,Male,None,7.4,0
+161,2023-12-30,15,North,Burglary,3,45,Other,None,8.8,0
+162,2023-08-31,15,North,Vehicle Theft,3,30,Male,None,24.1,0
+163,2023-05-30,23,Central,Theft,4,16,Female,None,9.9,0
+164,2023-05-29,20,North,Theft,4,42,Female,None,7.5,0
+165,2023-06-02,16,Central,Burglary,3,49,Male,None,25.0,0
+166,2023-10-25,18,North,Fraud,4,33,Female,None,6.4,0
+167,2023-04-28,23,Central,Fraud,1,39,Male,None,16.0,0
+168,2023-03-02,23,North,Drug Offence,5,28,Male,None,3.9,1
+169,2023-05-03,14,East,Burglary,3,unknown,Male,None,30.9,1
+170,2023-01-09,19,Central,Assault,4,47,Male,Firearm,29.3,0
+171,2023-02-08,20,South,Theft,1,39,Male,None,7.8,1
+172,2023-02-02,13,West,Robbery,2,,Female,Firearm,13.7,0
+173,2023-10-09,19,South,Drug Offence,3,54,Female,None,8.4,0
+174,2023-09-21,19,Central,Vandalism,3,20,Male,None,8.4,0
+175,2023-09-12,23,North,Vandalism,3,27,Female,None,11.6,0
+176,2023-06-18,23,South,Assault,4,36,Male,Blunt Object,19.4,1
+177,2023-09-19,17,South,Drug Offence,1,,Male,None,19.5,0
+178,2023-02-28,18,Central,Assault,4,44,Female,Knife,18.3,0
+179,2023-11-25,23,North,Theft,3,32,Female,None,,0
+180,2023-07-02,15,South,Burglary,3,,Male,None,20.0,0
+181,2023-12-09,23,Central,Theft,1,35,,None,7.4,0
+182,2023-02-25,18,South,Theft,3,36,Female,None,16.1,0
+183,2023-07-01,13,Central,Theft,1,46,Female,None,14.6,0
+184,2023-09-12,13,North,Assault,4,39,Male,Firearm,12.6,0
+185,2023-06-30,23,East,Vandalism,-1,40,Male,None,16.4,0
+186,2023-06-12,18,Central,Burglary,3,38,Male,None,4.3,1
+187,2023-03-02,23,South,Assault,3,32,Female,Firearm,8.5,0
+188,2023-05-20,16,North,Drug Offence,4,,Female,None,18.7,0
+189,2023-03-29,21,North,Fraud,3,38,Female,None,14.4,0
+190,2023-04-21,23,West,Robbery,2,30,Male,Blunt Object,6.2,0
+191,2023-09-07,13,North,Burglary,2,56,Female,None,14.2,0
+192,2023-08-19,8,Central,Vehicle Theft,4,51,Female,None,10.9,0
+193,2023-08-10,23,West,Theft,3,42,Male,None,24.4,0
+194,2023-05-13,14,East,Burglary,2,39,Female,None,7.7,0
+195,2023-12-17,19,East,Vehicle Theft,3,33,Male,None,,0
+196,2023-02-01,15,Central,Robbery,1,18,Male,Firearm,17.5,0
+197,2023-05-06,21,Central,Fraud,3,31,Female,None,13.3,0
+198,2023-02-13,13,South,Vandalism,1,,Male,None,12.9,0
+199,2023-05-04,18,Central,Vandalism,4,37,Other,None,38.1,0
+200,2023-12-18,22,Central,Burglary,3,40,Female,None,19.7,1
+201,2023-05-14,13,East,Theft,5,46,Male,None,12.1,0
+202,2023-11-28,15,North,Burglary,2,25,Male,None,5.7,1
+203,2023-06-30,17,Central,Theft,3,25,Female,None,11.8,0
+204,2023-09-13,10,Central,Vehicle Theft,5,53,Male,None,7.3,0
+205,2023-06-16,16,North,Burglary,4,44,Female,None,8.8,0
+206,2023-04-08,20,South,Robbery,2,29,Male,Blunt Object,9.0,1
+207,2023-10-06,17,West,Fraud,3,33,Male,None,23.4,0
+208,2023-12-20,17,Central,Fraud,3,33,Female,None,6.4,0
+209,2023-04-07,19,Central,Assault,3,34,Male,None,22.3,0
+210,2023-10-12,15,South,Assault,2,40,Female,Knife,17.9,0
+211,2023-04-06,23,North,Drug Offence,3,67,Female,None,17.7,1
+212,2023-09-19,23,South,Vandalism,1,36,Male,None,8.6,0
+213,2023-10-15,16,West,Vehicle Theft,3,43,Female,None,,0
+214,2023-06-14,22,South,Vehicle Theft,3,16,Female,None,8.1,0
+215,2023-09-26,18,North,Fraud,-1,28,Female,None,28.1,0
+216,2023-04-10,21,West,Theft,1,50,Male,None,23.7,1
+217,2023-01-29,23,Central,Robbery,4,39,Male,Blunt Object,30.5,1
+218,2023-02-05,22,West,Theft,3,16,Female,None,14.6,1
+219,2023-06-13,8,South,Vandalism,2,43,,None,13.3,0
+220,2023-11-26,22,South,Drug Offence,2,,Female,None,,0
+221,2023-02-16,23,West,Robbery,1,16,Female,None,37.7,0
+222,2023-06-16,18,South,Assault,2,54,Female,None,19.3,0
+223,2023-09-14,23,North,Theft,2,16,Male,None,7.3,1
+224,2023-03-15,15,Central,Drug Offence,4,46,Female,None,26.5,0
+225,2023-09-21,10,South,Theft,2,34,Male,None,13.0,0
+226,2023-04-22,20,South,Theft,4,16,Male,None,2.9,0
+227,2023-10-23,8,Central,Theft,2,40,Female,None,9.6,1
+228,2023-07-31,18,East,Theft,3,49,Male,None,23.7,0
+229,2023-07-19,23,South,Assault,3,39,Male,Blunt Object,17.9,1
+230,2023-03-06,8,North,Robbery,4,42,Female,Blunt Object,19.7,1
+231,2023-06-19,11,Central,Burglary,2,29,Female,None,26.4,1
+232,2023-11-09,13,North,Theft,1,16,Female,None,5.1,0
+233,2023-01-08,19,Central,Theft,1,43,Female,None,9.7,0
+234,2023-10-04,17,Central,Assault,2,57,Male,Knife,14.8,0
+235,2023-06-29,23,North,Theft,1,49,Female,None,24.0,1
+236,2023-09-20,23,Central,Vandalism,3,16,Male,None,8.1,1
+237,2023-08-31,22,Central,Theft,2,,Male,None,12.1,0
+238,2023-06-07,20,South,Burglary,5,23,Male,None,14.3,0
+239,2023-04-23,21,North,Assault,1,16,Male,None,9.4,0
+240,2023-08-17,14,West,Assault,3,35,Female,Blunt Object,14.2,0
+241,2023-02-21,23,West,Theft,2,39,Male,None,13.2,0
+242,2023-08-02,12,South,Theft,2,16,Female,None,10.8,0
+243,2023-02-04,23,West,Vehicle Theft,3,44,Male,None,20.8,1
+244,2023-08-26,23,West,Theft,1,42,Male,None,19.0,0
+245,2023-08-18,20,North,Assault,3,27,Female,Blunt Object,21.3,0
+246,2023-01-31,18,East,Assault,5,32,Female,None,22.2,0
+247,2023-10-04,21,Central,Burglary,2,16,Female,None,29.7,0
+248,2023-06-01,2,East,Assault,3,30,Male,Firearm,6.0,0
+249,2023-10-15,21,South,Fraud,4,34,Male,None,6.4,0
+250,2023-01-16,18,Central,Vehicle Theft,3,36,Female,None,20.0,0
+251,2023-03-07,19,Central,Burglary,2,39,Female,None,11.3,0
+252,2023-06-30,23,West,Burglary,1,37,Male,None,10.6,0
+253,2023-03-10,19,North,Theft,4,31,Female,None,9.7,0
+254,2023-05-01,12,CENTRAL,Assault,3,38,Female,Firearm,21.6,0
+255,2023-08-30,18,Central,Vandalism,2,47,Female,None,36.5,0
+256,2023-02-22,19,North,Theft,3,33,Male,None,22.1,0
+257,2023-09-05,20,East,Burglary,2,38,Female,None,11.0,0
+258,2023-02-07,20,East,Drug Offence,2,32,Male,None,21.1,0
+259,2023-03-05,23,North,Theft,3,26,Other,None,,0
+260,2023-08-03,12,Central,Assault,1,41,Male,None,2.6,1
+261,2023-10-17,20,Central,Fraud,4,27,Male,None,12.8,0
+262,2023-03-04,23,North,Theft,1,39,Male,None,5.2,0
+263,2023-04-20,9,East,Theft,2,34,Female,None,11.3,0
+264,2023-12-04,20,East,Theft,5,30,Other,None,15.6,1
+265,2023-12-28,15,North,Drug Offence,4,30,Female,None,39.8,0
+266,2023-08-01,17,South,Theft,3,27,Female,None,25.0,1
+267,2023-06-13,14,North,Theft,2,16,Other,None,5.2,0
+268,2023-05-07,18,South,Theft,2,39,Female,None,5.5,1
+269,2023-08-12,23,South,Theft,3,37,Male,None,9.5,0
+270,2023-08-04,11,East,Vandalism,3,45,Female,None,32.4,0
+271,2023-04-18,12,South,Theft,3,27,Male,None,5.4,0
+272,2023-01-09,11,West,Robbery,3,59,Male,None,9.8,0
+273,2023-02-25,23,North,Vandalism,3,29,Male,None,9.7,1
+274,2023-12-16,16,Central,Vehicle Theft,1,23,Male,None,17.5,1
+275,2023-06-02,19,Central,Theft,2,21,Female,None,21.4,0
+276,2023-06-26,17,South,Vehicle Theft,4,16,Other,None,19.1,0
+277,2023-06-20,13,South,Vandalism,1,54,Male,None,16.3,0
+278,2023-10-13,18,South,Theft,3,52,,None,6.1,0
+279,2023-01-24,23,East,Fraud,2,42,Male,None,15.0,0
+280,2023-01-31,23,Central,Vehicle Theft,3,22,Male,None,26.8,0
+281,2023-04-11,14,South,Burglary,2,58,Male,None,31.2,0
+282,2023-06-27,23,East,Drug Offence,4,29,Male,None,17.2,1
+283,2023-09-02,14,North,Assault,3,31,Male,Firearm,5.2,1
+284,2023-06-29,8,North,Vandalism,1,53,Male,None,17.4,1
+285,2023-06-11,23,Central,Drug Offence,4,43,Male,None,13.2,0
+286,2023-12-09,23,North,Burglary,2,63,Male,None,5.7,1
+287,2023-02-28,23,East,Vehicle Theft,2,37,Female,None,7.8,0
+288,2023-07-28,16,West,Burglary,3,29,Male,None,8.6,0
+289,2023-07-17,18,South,Fraud,2,26,Male,None,20.0,0
+290,2023-06-22,23,North,Vandalism,4,16,Female,None,30.6,1
+291,2023-10-22,21,East,Theft,2,30,Male,None,18.5,0
+292,2023-04-08,17,East,Assault,2,49,Female,Knife,,1
+293,2023-12-15,9,North,Burglary,2,42,Male,None,,0
+294,2023-05-02,20,East,Theft,2,34,Female,None,10.5,1
+295,2023-07-18,23,Central,Theft,4,,Female,None,18.7,0
+296,2023-07-10,12,Central,Burglary,3,37,Female,None,16.4,1
+297,2023-11-07,23,Central,Theft,5,47,Female,None,9.1,0
+298,2023-06-10,21,Central,Theft,5,40,Male,None,15.8,0
+299,2023-04-14,23,West,Fraud,2,36,Male,None,14.1,1
+300,2023-01-08,23,North,Vandalism,3,24,Male,None,12.0,0
+301,2023-05-13,15,Central,Fraud,2,45,Female,None,10.3,0
+302,2023-10-29,9,North,Burglary,2,16,Male,None,17.2,1
+303,2023-01-04,16,NORTH,Vehicle Theft,2,39,Male,None,10.6,0
+304,2023-11-24,23,North,Vandalism,2,67,Female,None,36.5,1
+305,2023-07-18,16,Central,Theft,2,16,Male,None,18.2,0
+306,2023-02-21,15,South,Theft,3,31,Male,None,17.4,1
+307,2023-04-21,8,Central,Vandalism,1,34,Female,None,12.9,0
+308,2023-07-22,23,East,Theft,4,28,Male,None,11.5,0
+309,2023-04-26,23,Central,Assault,2,47,Female,Knife,4.5,1
+310,2023-02-09,23,East,Drug Offence,5,40,Female,None,9.4,0
+311,2023-09-01,23,East,Theft,2,36,Female,None,5.2,0
+312,2023-09-03,22,Central,Theft,3,44,Male,None,5.1,0
+313,2023-02-13,18,Central,Drug Offence,1,34,Male,None,7.1,0
+314,2023-04-13,18,West,Robbery,5,75,Female,None,25.4,0
+315,2023-03-31,16,North,Theft,4,36,Female,None,25.3,0
+316,2023-08-29,23,South,Vehicle Theft,3,37,Female,None,9.5,1
+317,2023-09-24,22,Central,Vehicle Theft,1,16,Male,None,6.1,0
+318,2023-09-23,16,Central,Robbery,3,27,Male,None,11.2,0
+319,2023-12-09,22,South,Vandalism,2,49,Male,None,19.9,0
+320,2023-10-08,13,West,Burglary,4,,Male,None,22.9,0
+321,2023-04-28,23,Central,Theft,4,16,Male,None,15.7,0
+322,2023-02-09,15,East,Vandalism,3,34,Female,None,17.1,1
+323,2023-08-13,22,South,Burglary,1,52,Male,None,16.3,0
+324,2023-12-01,23,Central,Vandalism,-1,35,Female,None,,0
+325,2023-12-22,21,North,Vehicle Theft,4,30,Female,None,6.4,1
+326,2023-03-26,20,Central,Theft,4,16,Male,None,31.2,0
+327,2023-03-28,19,North,Vandalism,4,40,Female,None,15.7,0
+328,2023-01-14,19,South,Theft,1,43,Female,None,3.8,0
+329,2023-02-21,16,North,Vehicle Theft,3,16,Male,None,17.6,0
+330,2023-07-22,16,Central,Burglary,4,49,Male,None,8.4,0
+331,2023-07-19,23,East,Vandalism,1,44,Female,None,23.8,1
+332,2023-05-16,18,South,Robbery,3,49,Female,None,22.5,0
+333,2023-04-24,14,South,Assault,3,42,Female,Blunt Object,,0
+334,2023-10-30,16,South,Vandalism,2,42,Other,None,15.6,0
+335,2023-06-17,23,Central,Fraud,1,41,Male,None,26.6,1
+336,2023-10-23,23,East,Robbery,2,45,Female,Blunt Object,28.0,1
+337,2023-12-18,22,North,Fraud,2,16,,None,8.5,1
+338,2023-04-26,17,North,Drug Offence,3,16,Female,None,19.2,0
+339,2023-03-15,22,Central,Assault,2,24,Female,Firearm,10.3,1
+340,2023-12-14,15,South,Robbery,2,32,Female,Blunt Object,7.8,0
+341,2023-08-20,17,South,Theft,3,39,Female,None,28.0,0
+342,2023-04-17,23,North,Fraud,3,38,Male,None,20.8,0
+343,2023-08-15,23,West,Robbery,2,49,Female,Blunt Object,16.2,1
+344,2023-07-07,13,East,Assault,2,49,Male,None,9.0,0
+345,2023-11-27,14,Central,Theft,3,23,Female,None,28.4,0
+346,2023-04-04,20,East,Vehicle Theft,1,37,Female,None,43.0,0
+347,2023-12-28,23,North,Assault,3,23,Female,Blunt Object,8.3,0
+348,2023-12-08,8,West,Vandalism,3,32,Male,None,7.3,1
+349,2023-03-07,21,Central,Theft,3,38,Female,None,14.2,1
+350,2023-03-02,11,North,Drug Offence,4,16,Male,None,19.9,0
+351,2023-07-14,15,North,Theft,1,65,Male,None,11.8,0
+352,2023-01-17,17,Central,Theft,1,41,Male,None,72.2,0
+353,2023-04-20,16,East,Vehicle Theft,3,26,Female,None,15.4,1
+354,2023-06-08,16,South,Drug Offence,3,59,Male,None,10.3,0
+355,2023-12-20,19,Central,Theft,3,29,Other,None,10.9,0
+356,2023-12-29,16,SOUTH,Assault,2,36,Male,Knife,32.9,0
+357,2023-02-25,10,West,Fraud,4,,Female,None,13.5,0
+358,2023-11-22,23,East,Vehicle Theft,4,55,Female,None,27.5,0
+359,2023-02-03,23,South,Assault,3,33,Female,None,5.0,0
+360,2023-10-01,23,North,Robbery,3,36,Female,Blunt Object,24.0,1
+361,2023-11-05,10,Central,Fraud,1,50,Female,None,9.2,0
+362,2023-11-22,21,West,Fraud,4,42,Female,None,21.0,0
+363,2023-03-23,23,East,Fraud,4,33,Female,None,9.2,0
+364,2023-11-23,13,South,Robbery,4,48,Male,Firearm,11.4,0
+365,2023-02-12,19,West,Theft,2,67,Male,None,7.7,0
+366,2023-07-09,18,Central,Vehicle Theft,4,38,Female,None,21.2,0
+367,2023-06-21,23,East,Vehicle Theft,4,36,Male,None,22.9,1
+368,2023-04-26,23,Central,Fraud,5,36,Female,None,9.4,0
+369,2023-01-09,9,Central,Theft,2,,Female,None,5.8,1
+370,2023-10-09,23,North,Theft,3,26,Male,None,27.3,0
+371,2023-05-03,14,North,Fraud,4,30,Female,None,10.0,0
+372,2023-08-30,23,West,Theft,3,16,Female,None,13.1,0
+373,2023-05-30,23,North,Drug Offence,2,19,Female,None,8.5,1
+374,2023-05-17,13,East,Assault,3,27,Female,Knife,20.2,1
+375,2023-11-20,22,EAST,Fraud,3,33,Female,None,20.5,0
+376,2023-02-04,18,South,Vehicle Theft,3,57,Female,None,29.5,0
+377,2023-09-26,22,West,Assault,3,41,Female,Firearm,24.4,0
+378,2023-09-30,20,North,Burglary,3,22,Male,None,23.5,0
+379,2023-05-19,23,North,Vandalism,4,25,Female,None,13.8,1
+380,2023-04-06,19,Central,Robbery,2,52,Female,Blunt Object,12.9,0
+381,2023-01-02,18,Central,Assault,2,49,Male,Knife,20.1,0
+382,2023-12-08,23,West,Vandalism,3,34,Male,None,13.4,1
+383,2023-12-12,22,North,Drug Offence,4,28,Female,None,24.8,1
+384,2023-03-29,23,North,Assault,1,49,Male,Knife,8.2,1
+385,2023-01-12,15,Central,Theft,-1,21,Female,None,5.0,0
+386,2023-02-14,13,SOUTH,Assault,1,39,Male,Blunt Object,18.9,0
+387,2023-01-25,16,East,Assault,3,64,Male,None,10.7,0
+388,2023-10-31,15,North,Theft,2,37,Female,None,7.5,0
+389,2023-11-22,23,East,Theft,2,24,Male,None,38.6,0
+390,2023-02-25,23,South,Vandalism,4,39,,None,14.4,0
+391,2023-09-30,18,EAST,Burglary,2,28,Female,None,6.5,0
+392,2023-03-07,23,Central,Drug Offence,3,16,Female,None,10.0,0
+393,2023-05-15,23,South,Theft,2,43,Male,None,12.3,0
+394,2023-08-07,20,Central,Theft,4,49,Female,None,18.7,0
+395,2023-09-20,14,North,Fraud,3,30,Female,None,10.0,0
+396,2023-11-16,23,East,Vehicle Theft,2,29,Female,None,13.2,0
+397,2023-01-17,19,South,Burglary,3,21,Male,None,16.5,1
+398,2023-03-13,20,Central,Theft,4,32,Male,None,18.1,1
+399,2023-04-13,17,West,Theft,3,27,Female,None,13.7,0
+400,2023-04-24,14,Central,Robbery,1,21,Female,None,32.7,0
+401,2023-12-31,10,South,Assault,4,59,Male,None,20.3,0
+402,2023-10-11,23,West,Burglary,2,40,Female,None,19.8,0
+403,2023-04-27,14,South,Theft,4,41,,None,19.4,0
+404,2023-12-21,23,East,Assault,4,45,Female,Blunt Object,24.9,1
+405,2023-07-02,12,South,Drug Offence,3,44,Female,None,16.0,0
+406,2023-07-02,11,East,Vandalism,3,29,Female,None,8.1,0
+407,2023-06-08,22,South,Assault,3,38,Female,Blunt Object,17.7,1
+408,2023-02-22,23,East,Theft,4,31,Male,None,18.8,0
+409,2023-12-08,19,Central,Burglary,2,40,Female,None,26.8,0
+410,2023-01-06,22,East,Burglary,3,38,Male,None,7.6,0
+411,2023-03-05,8,Central,Fraud,4,29,Female,None,8.7,1
+412,2023-03-25,15,West,Vehicle Theft,2,,Female,None,14.7,0
+413,2023-04-12,13,Central,Vehicle Theft,2,36,Male,None,19.7,0
+414,2023-02-18,8,Central,Drug Offence,1,31,Male,None,6.8,1
+415,2023-01-07,20,West,Drug Offence,2,16,Male,None,7.8,0
+416,2023-09-05,6,Central,Drug Offence,1,41,Male,None,22.1,1
+417,2023-12-20,11,North,Theft,4,47,Male,None,7.0,0
+418,2023-02-14,16,East,Theft,5,67,Female,None,,0
+419,2023-04-19,14,Central,Burglary,4,29,Female,None,22.8,0
+420,2023-07-04,21,Central,Robbery,1,27,Female,None,19.5,1
+421,2023-12-05,21,South,Theft,4,20,Female,None,10.1,0
+422,2023-09-11,23,Central,Vehicle Theft,4,37,Female,None,18.4,0
+423,2023-10-07,23,Central,Vandalism,2,37,Male,None,16.6,1
+424,2023-08-01,23,Central,Robbery,3,23,Female,None,13.4,0
+425,2023-06-02,19,North,Theft,1,32,Female,None,11.6,1
+426,2023-03-14,21,North,Burglary,3,16,Female,None,18.0,0
+427,2023-11-12,22,Central,Theft,2,46,Female,None,7.4,0
+428,2023-10-21,20,South,Vehicle Theft,3,24,Female,None,17.9,1
+429,2023-01-10,17,South,Robbery,1,34,Female,Blunt Object,15.9,1
+430,2023-09-19,17,Central,Fraud,3,16,Female,None,16.5,0
+431,2023-01-31,14,North,Burglary,4,26,Male,None,8.6,1
+432,2023-09-27,22,West,Assault,2,30,Female,None,27.2,1
+433,2023-10-29,18,South,Assault,2,34,Male,None,10.1,1
+434,2023-02-17,15,North,Fraud,1,40,Male,None,11.0,0
+435,2023-06-08,15,North,Fraud,3,,Female,None,13.2,0
+436,2023-02-15,12,Central,Theft,2,44,Male,None,19.5,0
+437,2023-07-27,23,East,Drug Offence,1,47,Other,None,16.2,0
+438,2023-12-05,19,West,Theft,3,unknown,Male,None,5.7,0
+439,2023-01-30,14,West,Vehicle Theft,2,41,Female,None,14.3,0
+440,2023-05-26,23,Central,Theft,2,34,Male,None,14.9,0
+441,2023-12-22,16,North,Burglary,2,47,Female,None,27.5,0
+442,2023-04-20,11,Central,Vehicle Theft,4,48,Male,None,12.2,0
+443,2023-02-18,23,North,Theft,3,42,Male,None,,0
+444,2023-06-28,16,North,Assault,3,16,Male,None,47.5,0
+445,2023-07-05,17,South,Assault,3,23,Female,None,25.1,1
+446,2023-08-30,19,Central,Theft,2,30,Other,None,8.3,1
+447,2023-04-25,23,West,Fraud,3,44,Other,None,20.8,0
+448,2023-12-15,19,Central,Vehicle Theft,3,34,Male,None,18.0,0
+449,2023-07-10,12,Central,Vehicle Theft,2,49,Male,None,12.0,0
+450,2023-04-15,22,West,Burglary,3,51,Male,None,20.9,0
+451,2023-12-17,16,East,Robbery,2,50,Female,None,8.2,1
+452,2023-12-04,23,North,Theft,3,50,Female,None,10.2,0
+453,2023-07-02,19,South,Theft,3,21,Male,None,13.2,0
+454,2023-01-10,6,Central,Theft,1,40,Female,None,11.7,0
+455,2023-08-06,21,Central,Drug Offence,4,26,Female,None,19.8,1
+456,2023-07-22,23,NORTH,Vehicle Theft,1,16,Male,None,14.1,1
+457,2023-02-24,23,North,Fraud,2,30,Male,None,11.1,1
+458,2023-08-20,23,South,Robbery,4,51,Male,None,24.9,0
+459,2023-11-03,13,Central,Assault,2,40,Male,Firearm,19.4,1
+460,2023-02-08,23,South,Robbery,1,60,,Knife,6.4,0
+461,2023-09-22,15,East,Robbery,2,36,Female,Blunt Object,6.3,0
+462,2023-02-21,20,Central,Assault,4,66,Male,None,11.1,1
+463,2023-10-01,11,Central,Theft,1,36,Female,None,6.8,0
+464,2023-06-02,15,North,Theft,4,,Female,None,23.0,1
+465,2023-01-03,15,East,Drug Offence,3,17,Female,None,10.5,0
+466,2023-12-19,23,South,Assault,1,48,Female,None,,0
+467,2023-03-02,23,East,Drug Offence,2,27,Male,None,36.2,0
+468,2023-08-06,21,North,Theft,2,26,Male,None,20.7,1
+469,2023-03-08,11,CENTRAL,Robbery,4,51,Male,None,4.6,0
+470,2023-12-07,17,South,Theft,4,49,Female,None,10.7,1
+471,2023-09-27,15,Central,Burglary,1,49,Female,None,12.9,0
+472,2023-10-21,23,East,Theft,2,29,Male,None,16.6,1
+473,2023-06-07,23,Central,Theft,2,33,Male,None,22.3,0
+474,2023-06-20,23,North,Drug Offence,4,33,Female,None,39.5,0
+475,2023-08-20,14,South,Burglary,1,,Male,None,31.1,1
+476,2023-10-14,3,South,Vandalism,5,54,Other,None,14.0,1
+477,2023-11-06,8,South,Assault,3,39,Male,None,13.9,0
+478,2023-01-07,23,North,Assault,2,60,Male,Firearm,29.5,0
+479,2023-08-31,17,West,Robbery,2,,Male,None,14.4,0
+480,2023-02-09,14,East,Theft,-1,31,Male,None,10.6,1
+481,2023-04-16,23,West,Drug Offence,1,45,Male,None,23.2,0
+482,2023-10-30,23,South,Vehicle Theft,3,56,Female,None,17.0,1
+483,2023-04-02,19,South,Fraud,1,60,Male,None,6.2,0
+484,2023-10-18,17,South,Assault,1,49,Female,Blunt Object,12.3,1
+485,2023-06-18,18,North,Theft,2,34,Male,None,6.9,0
+486,2023-03-26,20,North,Drug Offence,1,31,Male,None,2.9,0
+487,2023-05-02,23,South,Burglary,2,41,Male,None,33.2,0
+488,2023-07-13,22,Central,Theft,2,56,Male,None,15.4,0
+489,2023-10-07,23,Central,Burglary,2,40,,None,12.5,0
+490,2023-08-10,23,West,Fraud,5,40,Male,None,11.1,0
+491,2023-12-07,12,Central,Vandalism,3,35,Female,None,14.6,1
+492,2023-11-13,23,South,Fraud,3,30,Female,None,11.0,0
+493,2023-10-02,17,South,Fraud,1,,Female,None,8.4,0
+494,2023-08-09,4,Central,Theft,2,36,Male,None,11.3,1
+495,2023-04-16,6,West,Drug Offence,3,56,Female,None,28.0,0
+496,2023-05-31,13,Central,Assault,2,31,Female,Blunt Object,22.9,0
+497,2023-02-13,22,West,Vandalism,4,,Male,None,11.4,1
+498,2023-05-17,20,East,Theft,1,23,Male,None,34.9,1
+499,2023-12-05,20,Central,Drug Offence,2,43,Female,None,13.9,1
+500,2023-06-05,23,Central,Burglary,2,52,Female,None,9.4,1
+501,2023-02-11,11,North,Theft,3,55,Male,None,17.4,0
+502,2023-08-26,19,North,Assault,2,37,Male,Blunt Object,30.2,0
+503,2023-12-18,21,Central,Theft,3,41,Other,None,27.4,0
+504,2023-11-13,15,West,Theft,3,32,Male,None,9.7,1
+505,2023-04-11,19,Central,Vandalism,2,41,Female,None,7.5,1
+506,2023-06-15,9,East,Assault,3,38,Female,None,11.9,0
+507,2023-07-13,23,Central,Drug Offence,3,35,Female,None,18.8,0
+508,2023-04-01,15,West,Burglary,3,36,Female,None,21.4,0
+509,2023-04-09,23,Central,Fraud,2,40,Male,None,25.5,0
+510,2023-03-28,19,North,Assault,4,30,Female,Firearm,15.8,1
+511,2023-12-30,23,South,Vandalism,3,31,Female,None,16.1,0
+512,2023-09-30,19,CENTRAL,Vandalism,2,56,Female,None,15.5,0
+513,2023-11-03,19,East,Assault,3,69,Male,Blunt Object,23.8,1
+514,2023-10-26,15,Central,Drug Offence,5,18,Male,None,21.6,0
+515,2023-12-17,20,South,Burglary,1,18,Male,None,9.5,0
+516,2023-02-08,21,South,Theft,4,22,Male,None,20.3,0
+517,2023-11-18,14,South,Vandalism,1,33,Female,None,23.1,0
+518,2023-01-25,18,Central,Vehicle Theft,3,46,Female,None,24.0,0
+519,2023-06-23,15,Central,Theft,5,42,Female,None,17.0,0
+520,2023-08-05,23,Central,Assault,3,36,Female,Firearm,16.5,0
+521,2023-05-11,18,North,Vehicle Theft,3,41,Male,None,14.3,0
+522,2023-02-23,23,Central,Fraud,2,25,Male,None,15.0,0
+523,2023-03-12,18,West,Drug Offence,3,31,Male,None,32.2,0
+524,2023-10-29,21,South,Robbery,3,34,Male,Firearm,15.3,1
+525,2023-04-27,11,SOUTH,Vandalism,2,,Male,None,9.9,0
+526,2023-04-24,16,North,Burglary,2,19,Male,None,17.2,0
+527,2023-12-04,20,Central,Drug Offence,3,19,Male,None,21.2,1
+528,2023-02-22,23,South,Burglary,2,44,Female,None,,0
+529,2023-12-01,20,North,Fraud,2,37,Male,None,8.3,0
+530,2023-12-03,23,North,Assault,1,42,Male,Firearm,29.0,1
+531,2023-08-07,23,North,Robbery,3,16,Male,Knife,20.8,0
+532,2023-03-02,23,South,Fraud,3,16,Female,None,28.2,0
+533,2023-02-26,19,West,Assault,3,43,Female,None,6.7,1
+534,2023-04-14,23,Central,Vehicle Theft,4,16,Male,None,24.4,0
+535,2023-07-30,16,South,Assault,3,50,Male,Firearm,8.1,0
+536,2023-02-26,14,Central,Vandalism,3,16,Female,None,12.6,0
+537,2023-06-16,12,North,Burglary,3,45,Female,None,21.1,0
+538,2023-02-12,23,East,Assault,3,22,Female,Knife,7.7,1
+539,2023-07-17,23,Central,Assault,2,48,Female,Knife,10.9,0
+540,2023-01-08,17,South,Theft,5,76,Female,None,6.6,0
+541,2023-09-16,23,North,Theft,2,16,Female,None,,0
+542,2023-01-21,23,Central,Vandalism,2,43,Male,None,9.4,1
+543,2023-03-13,23,West,Vandalism,3,16,Female,None,14.8,0
+544,2023-03-05,10,North,Vandalism,3,40,Male,None,18.0,0
+545,2023-10-31,17,East,Theft,1,31,Female,None,17.1,0
+546,2023-01-20,16,North,Burglary,4,36,Male,None,16.3,0
+547,2023-06-06,7,West,Theft,3,22,Male,None,16.3,0
+548,2023-08-04,23,North,Fraud,2,44,Female,None,6.9,1
+549,2023-07-08,17,North,Vehicle Theft,4,16,Female,None,13.0,0
+550,2023-09-06,23,East,Theft,3,50,Male,None,16.2,0
+551,2023-10-21,23,North,Vandalism,1,29,,None,15.3,0
+552,2023-05-24,17,North,Theft,5,16,Male,None,13.8,0
+553,2023-10-30,16,West,Burglary,4,55,Male,None,10.1,0
+554,2023-04-27,20,South,Theft,3,33,Female,None,16.9,1
+555,2023-12-26,23,East,Burglary,5,59,Male,None,18.5,0
+556,2023-07-04,16,South,Vandalism,3,50,Male,None,11.7,1
+557,2023-09-26,15,East,Drug Offence,3,24,Female,None,23.6,0
+558,2023-11-16,23,West,Theft,2,33,Male,None,29.3,0
+559,2023-10-17,21,South,Robbery,3,36,Male,None,14.9,0
+560,2023-11-07,7,North,Vandalism,3,54,,None,9.6,0
+561,2023-07-15,12,Central,Drug Offence,3,40,Female,None,7.6,0
+562,2023-01-16,23,South,Vandalism,2,36,Male,None,12.5,1
+563,2023-06-29,21,East,Burglary,3,31,Male,None,14.4,1
+564,2023-03-08,14,North,Vandalism,3,33,Female,None,7.4,1
+565,2023-11-21,18,Central,Burglary,1,51,Male,None,12.3,1
+566,2023-03-28,19,North,Drug Offence,1,34,Male,None,23.0,0
+567,2023-03-25,23,South,Assault,3,29,Female,Blunt Object,4.1,0
+568,2023-04-02,11,East,Vandalism,1,,Female,None,15.4,0
+569,2023-08-23,14,Central,Theft,3,27,Male,None,10.9,1
+570,2023-07-28,21,South,Assault,2,16,Female,Blunt Object,14.6,0
+571,2023-12-13,18,East,Vehicle Theft,4,24,Female,None,30.0,0
+572,2023-06-01,22,West,Vandalism,2,,Male,None,14.3,0
+573,2023-04-14,12,Central,Assault,4,,Female,Firearm,13.2,0
+574,2023-01-18,21,West,Drug Offence,2,43,Female,None,20.2,1
+575,2023-01-03,23,South,Vehicle Theft,3,16,Female,None,17.0,0
+576,2023-05-17,22,East,Burglary,4,41,Female,None,15.4,0
+577,2023-12-04,20,Central,Robbery,2,32,Female,Knife,17.3,1
+578,2023-07-11,18,South,Assault,4,28,Other,Knife,26.0,0
+579,2023-11-23,14,South,Vandalism,2,36,Female,None,22.2,0
+580,2023-02-07,19,North,Burglary,3,28,,None,12.8,0
+581,2023-02-04,23,North,Theft,4,16,Female,None,29.3,0
+582,2023-11-01,18,SOUTH,Drug Offence,4,46,Female,None,11.3,0
+583,2023-02-08,14,South,Drug Offence,5,37,Female,None,15.4,0
+584,2023-01-19,16,Central,Vehicle Theft,2,30,Male,None,16.3,0
+585,2023-05-28,20,North,Drug Offence,1,21,Male,None,12.4,0
+586,2023-12-04,17,Central,Fraud,2,16,Female,None,27.7,0
+587,2023-09-09,22,West,Fraud,4,37,Male,None,,1
+588,2023-02-06,22,West,Fraud,3,,Female,None,13.7,0
+589,2023-11-02,23,North,Assault,3,37,Female,Firearm,23.8,0
+590,2023-11-04,23,Central,Assault,2,16,Female,Firearm,11.5,0
+591,2023-10-20,23,Central,Theft,4,37,Male,None,7.2,0
+592,2023-11-26,13,North,Vandalism,1,33,Female,None,15.6,1
+593,2023-03-29,14,West,Burglary,4,45,,None,,0
+594,2023-12-24,19,South,Burglary,5,42,Female,None,7.9,0
+595,2023-04-28,16,Central,Robbery,3,16,Male,Knife,4.2,0
+596,2023-10-20,12,Central,Assault,3,41,Female,Blunt Object,4.5,1
+597,2023-07-31,16,Central,Theft,2,21,Female,None,4.7,0
+598,2023-10-12,16,East,Vehicle Theft,1,16,Female,None,31.1,1
+599,2023-08-18,15,South,Vehicle Theft,2,32,Female,None,4.7,0
+600,2023-08-23,17,South,Theft,2,39,Male,None,8.3,0
+601,2023-08-13,23,North,Theft,1,16,Male,None,13.8,1
+602,2023-10-12,20,West,Burglary,5,43,Male,None,19.8,0
+603,2023-09-27,23,North,Fraud,-1,44,Other,None,20.8,0
+604,2023-02-19,20,East,Vehicle Theft,3,35,Female,None,9.6,0
+605,2023-10-29,17,West,Theft,2,23,Male,None,15.3,0
+606,2023-07-15,19,South,Fraud,3,21,,None,13.6,0
+607,2023-04-28,21,West,Theft,4,47,Male,None,14.8,0
+608,2023-07-07,22,Central,Assault,3,16,Female,Knife,15.8,0
+609,2023-12-19,23,South,Drug Offence,3,48,Male,None,18.0,0
+610,2023-11-10,14,Central,Theft,3,32,Male,None,10.8,0
+611,2023-11-01,23,North,Theft,2,33,Male,None,25.5,1
+612,2023-06-18,20,Central,Assault,1,16,Male,Knife,33.3,0
+613,2023-10-14,10,Central,Vandalism,1,32,Male,None,12.2,0
+614,2023-05-21,23,Central,Drug Offence,3,42,Male,None,,0
+615,2023-09-08,23,North,Drug Offence,3,17,Female,None,11.2,0
+616,2023-08-22,14,South,Theft,1,40,Female,None,15.4,0
+617,2023-04-02,19,North,Theft,3,35,Male,None,13.7,1
+618,2023-04-08,9,North,Fraud,3,26,Female,None,15.1,1
+619,2023-01-23,11,West,Burglary,1,45,Male,None,24.1,0
+620,2023-02-21,23,West,Vehicle Theft,2,16,Female,None,13.3,1
+621,2023-06-08,16,Central,Vandalism,3,39,Female,None,7.7,1
+622,2023-06-24,12,North,Theft,3,55,Male,None,10.7,1
+623,2023-03-02,20,South,Vehicle Theft,2,53,Female,None,13.3,1
+624,2023-06-02,16,East,Theft,3,39,Female,None,16.1,0
+625,2023-08-09,16,NORTH,Assault,4,30,Female,None,9.6,0
+626,2023-03-26,23,East,Robbery,4,26,Male,Knife,10.2,0
+627,2023-05-04,12,Central,Assault,3,30,Male,Knife,16.4,0
+628,2023-05-15,14,North,Vandalism,2,41,Male,None,16.7,1
+629,2023-07-04,20,East,Vandalism,2,24,Other,None,22.5,0
+630,2023-05-14,23,South,Drug Offence,3,44,Female,None,10.6,0
+631,2023-09-26,23,East,Drug Offence,3,62,Male,None,18.8,1
+632,2023-04-30,15,Central,Robbery,3,33,Female,None,13.7,0
+633,2023-06-08,23,Central,Theft,3,17,Male,None,11.4,1
+634,2023-05-19,14,Central,Fraud,4,17,Male,None,13.9,0
+635,2023-03-08,23,Central,Drug Offence,3,44,Female,None,14.9,0
+636,2023-09-08,12,Central,Burglary,4,,Female,None,7.3,0
+637,2023-03-27,23,South,Assault,4,45,Female,Firearm,7.6,0
+638,2023-04-19,15,South,Assault,2,27,Female,Blunt Object,20.1,0
+639,2023-10-17,23,South,Theft,1,45,Female,None,12.0,0
+640,2023-12-13,23,North,Vandalism,4,32,Female,None,16.2,0
+641,2023-09-02,13,Central,Burglary,3,24,Male,None,19.8,0
+642,2023-12-01,16,South,Fraud,1,29,Female,None,14.0,1
+643,2023-11-08,23,Central,Vehicle Theft,2,18,Female,None,19.0,0
+644,2023-06-25,23,West,Vehicle Theft,4,60,Male,None,14.9,0
+645,2023-10-09,19,Central,Assault,2,33,Male,None,15.3,0
+646,2023-04-30,19,South,Burglary,2,42,Male,None,25.1,1
+647,2023-06-18,23,West,Fraud,4,27,Male,None,13.2,1
+648,2023-07-15,20,South,Fraud,2,20,Female,None,,1
+649,2023-12-17,11,South,Assault,2,31,Male,None,6.6,1
+650,2023-11-06,14,East,Vehicle Theft,3,48,Female,None,15.9,0
+651,2023-06-28,20,Central,Theft,3,27,Male,None,28.2,0
+652,2023-08-27,23,South,Vehicle Theft,3,23,Male,None,40.0,0
+653,2023-03-15,23,West,Theft,4,36,Male,None,6.7,1
+654,2023-10-21,23,West,Theft,3,40,Male,None,12.0,0
+655,2023-07-21,21,North,Robbery,3,55,Other,None,8.5,0
+656,2023-07-14,23,North,Theft,3,39,Male,None,13.5,1
+657,2023-10-07,15,East,Theft,3,42,Male,None,21.8,1
+658,2023-08-20,18,South,Theft,3,43,Male,None,25.5,1
+659,2023-01-27,14,CENTRAL,Assault,3,19,Male,None,25.9,0
+660,2023-04-16,12,Central,Fraud,4,21,Female,None,6.4,0
+661,2023-03-06,21,Central,Theft,-1,unknown,Female,None,14.7,0
+662,2023-09-26,20,North,Vandalism,3,17,Male,None,10.5,0
+663,2023-01-13,23,Central,Vehicle Theft,2,,Female,None,13.1,0
+664,2023-03-15,22,Central,Theft,3,38,Male,None,11.3,0
+665,2023-08-07,20,Central,Theft,3,35,,None,6.6,1
+666,2023-09-11,22,West,Vehicle Theft,3,16,Female,None,25.7,0
+667,2023-07-03,19,Central,Vehicle Theft,5,61,Male,None,9.7,0
+668,2023-11-11,21,Central,Robbery,2,22,Female,None,10.6,1
+669,2023-12-02,15,North,Vehicle Theft,3,61,Female,None,28.3,0
+670,2023-02-18,21,Central,Theft,4,16,Male,None,5.9,0
+671,2023-12-14,23,West,Assault,3,23,Other,Knife,17.8,0
+672,2023-08-13,15,West,Fraud,5,16,Female,None,23.3,0
+673,2023-08-21,19,North,Burglary,2,39,Male,None,27.2,1
+674,2023-02-04,15,North,Fraud,3,20,Female,None,,0
+675,2023-08-15,16,North,Assault,2,20,Female,Firearm,,0
+676,2023-09-22,12,Central,Fraud,2,16,Female,None,23.3,1
+677,2023-07-31,23,North,Assault,3,44,Female,Blunt Object,13.6,0
+678,2023-01-31,23,Central,Burglary,4,43,Female,None,9.0,1
+679,2023-07-10,22,Central,Theft,3,,Female,None,29.3,0
+680,2023-12-08,23,South,Theft,4,25,Female,None,19.3,1
+681,2023-09-22,18,Central,Fraud,3,37,Male,None,14.7,0
+682,2023-02-20,23,Central,Theft,2,17,Male,None,6.8,0
+683,2023-12-17,18,South,Theft,5,30,Female,None,3.6,1
+684,2023-12-16,21,North,Theft,-1,27,Female,None,17.7,1
+685,2023-03-03,17,Central,Theft,2,40,Male,None,3.5,0
+686,2023-10-20,21,Central,Vehicle Theft,2,47,Female,None,,0
+687,2023-05-29,23,Central,Assault,2,47,,Knife,9.9,0
+688,2023-08-05,18,Central,Drug Offence,4,23,Female,None,11.3,1
+689,2023-06-12,23,East,Theft,2,,Male,None,26.1,1
+690,2023-10-13,20,West,Vandalism,3,,Female,None,10.0,0
+691,2023-12-30,21,North,Assault,3,30,Male,Firearm,15.0,0
+692,2023-10-18,14,North,Assault,4,25,Male,Firearm,10.0,0
+693,2023-12-06,22,East,Vehicle Theft,2,27,Female,None,16.9,1
+694,2023-12-12,18,SOUTH,Drug Offence,2,57,Female,None,15.7,0
+695,2023-02-02,15,Central,Vehicle Theft,3,38,Male,None,14.7,0
+696,2023-04-03,14,Central,Theft,3,36,Female,None,23.3,1
+697,2023-09-21,23,North,Theft,3,31,Female,None,5.9,0
+698,2023-08-04,17,South,Vandalism,2,66,Male,None,5.0,0
+699,2023-01-19,10,Central,Burglary,4,51,Male,None,,0
+700,2023-02-04,15,North,Fraud,2,25,Female,None,15.7,0
+701,2023-07-09,19,North,Robbery,2,30,Female,Knife,18.3,1
+702,2023-08-13,22,Central,Robbery,2,31,Male,Knife,2.2,0
+703,2023-03-03,22,North,Vehicle Theft,4,36,Female,None,18.2,0
+704,2023-03-04,23,South,Fraud,3,25,Female,None,31.7,0
+705,2023-02-17,15,South,Theft,3,40,Female,None,12.1,1
+706,2023-07-26,21,Central,Theft,4,53,Female,None,29.7,0
+707,2023-01-03,14,Central,Vandalism,5,17,Male,None,17.5,0
+708,2023-07-28,15,East,Assault,1,19,Male,Blunt Object,28.0,0
+709,2023-06-23,13,North,Burglary,2,28,Male,None,25.4,0
+710,2023-06-20,12,Central,Assault,2,28,Female,None,12.2,1
+711,2023-09-05,23,Central,Fraud,-1,60,Female,None,21.8,1
+712,2023-07-10,23,East,Vehicle Theft,2,47,Female,None,12.1,1
+713,2023-09-23,23,East,Robbery,2,46,Male,Blunt Object,31.5,0
+714,2023-10-06,19,WEST,Assault,1,31,Female,None,12.7,0
+715,2023-12-02,23,South,Burglary,3,30,Male,None,18.7,1
+716,2023-10-19,8,North,Robbery,3,16,Male,Knife,34.3,0
+717,2023-07-08,23,North,Burglary,3,44,Male,None,19.1,1
+718,2023-06-29,20,Central,Robbery,3,40,Female,None,11.5,0
+719,2023-03-28,23,South,Vandalism,3,51,Male,None,7.0,0
+720,2023-08-07,21,South,Theft,2,unknown,,None,6.0,0
+721,2023-02-20,13,Central,Theft,5,32,Other,None,18.1,0
+722,2023-12-06,10,West,Theft,3,36,Female,None,13.9,0
+723,2023-11-05,15,North,Vehicle Theft,1,46,Male,None,7.6,0
+724,2023-02-13,22,Central,Vandalism,2,16,Female,None,20.7,0
+725,2023-10-14,23,North,Theft,1,44,Female,None,20.6,0
+726,2023-02-12,11,West,Vehicle Theft,3,34,Male,None,13.8,1
+727,2023-09-21,13,West,Assault,3,,Female,Firearm,28.6,0
+728,2023-02-02,15,South,Assault,2,16,Female,Firearm,5.3,1
+729,2023-06-28,17,West,Drug Offence,5,32,Male,None,11.7,0
+730,2023-08-29,11,West,Theft,3,53,Female,None,19.1,0
+731,2023-09-24,10,East,Theft,4,56,Male,None,8.1,0
+732,2023-06-02,14,West,Robbery,2,39,Male,Blunt Object,21.7,1
+733,2023-12-03,20,North,Theft,2,60,Female,None,24.8,0
+734,2023-10-10,12,East,Vandalism,3,33,Male,None,2.8,1
+735,2023-03-18,18,South,Theft,3,46,Male,None,29.1,0
+736,2023-09-02,23,East,Theft,1,28,Male,None,,1
+737,2023-09-24,11,Central,Theft,3,27,Male,None,11.0,1
+738,2023-05-02,18,East,Assault,3,25,Male,Firearm,6.3,1
+739,2023-09-27,23,West,Theft,3,,Female,None,23.1,0
+740,2023-11-24,16,North,Theft,2,51,Male,None,7.3,1
+741,2023-10-26,16,West,Vehicle Theft,2,26,Male,None,18.5,0
+742,2023-10-06,23,North,Burglary,3,24,Female,None,7.5,1
+743,2023-08-20,17,Central,Burglary,3,19,Other,None,14.5,0
+744,2023-04-09,23,Central,Theft,3,31,Male,None,22.6,0
+745,2023-10-18,22,East,Burglary,4,57,Male,None,11.1,0
+746,2023-05-13,17,South,Burglary,2,61,Male,None,29.0,1
+747,2023-07-14,22,North,Vandalism,2,16,Male,None,19.3,0
+748,2023-04-25,21,South,Theft,3,29,Male,None,8.1,0
+749,2023-04-25,23,North,Vehicle Theft,3,21,Female,None,6.6,0
+750,2023-02-27,16,North,Drug Offence,2,47,Female,None,9.4,1
+751,2023-12-17,19,West,Theft,4,38,Male,None,14.1,0
+752,2023-02-23,19,South,Theft,4,,Female,None,30.3,0
+753,2023-02-01,23,East,Theft,4,35,Male,None,33.2,0
+754,2023-12-08,13,South,Vandalism,5,28,,None,10.9,0
+755,2023-07-22,23,West,Theft,2,55,Male,None,10.7,0
+756,2023-06-09,22,Central,Vehicle Theft,3,41,Male,None,20.9,1
+757,2023-09-27,11,Central,Fraud,3,43,,None,20.8,1
+758,2023-05-20,23,Central,Vehicle Theft,3,16,Male,None,26.7,0
+759,2023-02-16,23,South,Robbery,2,33,Female,Knife,27.0,0
+760,2023-09-24,23,South,Drug Offence,1,61,Male,None,9.0,0
+761,2023-03-06,23,East,Theft,3,51,,None,5.8,0
+762,2023-07-21,20,North,Assault,2,16,Female,Knife,19.4,0
+763,2023-12-13,9,Central,Burglary,3,30,Male,None,16.2,1
+764,2023-12-08,8,South,Drug Offence,2,,Male,None,,0
+765,2023-05-12,21,West,Robbery,2,56,Female,Knife,5.7,0
+766,2023-10-12,15,North,Fraud,3,37,Female,None,19.0,1
+767,2023-08-12,14,Central,Theft,3,24,Male,None,13.5,0
+768,2023-06-24,19,North,Drug Offence,3,34,Female,None,19.2,0
+769,2023-02-21,23,North,Assault,5,16,Male,Knife,7.8,0
+770,2023-05-18,10,Central,Assault,3,20,Male,Firearm,19.9,0
+771,2023-08-26,16,North,Drug Offence,3,34,Female,None,17.2,1
+772,2023-12-27,23,South,Assault,2,45,Male,Blunt Object,20.6,1
+773,2023-01-02,13,North,Assault,1,16,,None,11.3,0
+774,2023-09-19,23,North,Robbery,5,29,Male,Firearm,10.0,0
+775,2023-11-05,16,Central,Theft,2,47,Male,None,6.3,0
+776,2023-12-14,22,West,Burglary,2,16,Male,None,12.3,0
+777,2023-06-04,23,North,Theft,3,37,Male,None,24.3,0
+778,2023-02-13,23,North,Theft,3,35,Female,None,27.6,0
+779,2023-04-09,23,Central,Vehicle Theft,2,56,Female,None,7.4,0
+780,2023-11-07,12,South,Robbery,2,31,Male,Knife,14.1,1
+781,2023-11-17,23,West,Burglary,4,32,Male,None,30.5,1
+782,2023-08-21,14,Central,Assault,2,45,Female,None,32.6,0
+783,2023-02-14,21,Central,Assault,1,17,Male,None,12.0,0
+784,2023-02-14,21,Central,Vandalism,4,31,Male,None,25.4,0
+785,2023-06-24,22,South,Drug Offence,3,28,Female,None,23.3,0
+786,2023-08-03,21,WEST,Drug Offence,2,32,Male,None,22.3,0
+787,2023-01-12,14,North,Assault,1,,Female,Blunt Object,5.2,0
+788,2023-09-08,11,North,Burglary,2,41,Female,None,10.5,1
+789,2023-07-18,23,East,Assault,3,24,Female,None,13.3,0
+790,2023-01-05,20,East,Robbery,4,36,Male,Blunt Object,13.1,0
+791,2023-02-04,23,Central,Assault,2,,Male,None,14.0,0
+792,2023-06-15,19,Central,Vandalism,3,23,Male,None,34.4,0
+793,2023-09-21,11,North,Robbery,4,36,Female,Blunt Object,,0
+794,2023-10-29,23,East,Burglary,1,31,Female,None,,0
+795,2023-06-07,17,East,Burglary,4,33,Female,None,17.3,1
+796,2023-04-18,21,South,Assault,1,16,Male,None,14.1,1
+797,2023-12-20,15,East,Theft,3,52,Female,None,7.7,1
+798,2023-06-17,23,Central,Theft,3,24,Female,None,15.1,0
+799,2023-04-26,14,North,Fraud,4,47,Female,None,4.0,0
+800,2023-06-11,17,Central,Assault,3,26,Female,None,18.5,0
+801,2023-01-05,20,West,Theft,1,26,Male,None,3.6,0
+802,2023-04-21,12,South,Robbery,2,50,Male,None,17.7,0
+803,2023-07-08,21,North,Fraud,3,47,Female,None,10.2,1
+804,2023-12-02,23,Central,Burglary,3,37,Male,None,8.3,0
+805,2023-09-27,16,East,Vehicle Theft,3,44,Male,None,21.1,0
+806,2023-10-13,21,East,Drug Offence,4,30,Male,None,11.5,0
+807,2023-07-18,3,South,Vandalism,3,34,Male,None,14.7,0
+808,2023-02-10,19,Central,Vandalism,3,25,Female,None,5.3,0
+809,2023-05-23,17,West,Theft,1,46,Male,None,28.7,0
+810,2023-12-30,14,East,Drug Offence,2,25,Male,None,15.5,0
+811,2023-01-17,23,South,Assault,3,53,Female,Firearm,15.5,0
+812,2023-11-17,17,South,Drug Offence,2,30,Female,None,25.8,1
+813,2023-09-07,18,West,Robbery,3,34,Male,Blunt Object,18.7,0
+814,2023-04-14,17,West,Theft,4,44,Male,None,2.6,0
+815,2023-10-11,7,South,Theft,3,34,Male,None,30.1,0
+816,2023-11-02,12,North,Vandalism,1,30,Male,None,12.0,1
+817,2023-01-16,23,North,Robbery,1,34,Male,Knife,29.2,0
+818,2023-02-08,6,EAST,Theft,5,46,Male,None,11.8,0
+819,2023-08-31,14,South,Fraud,2,25,Female,None,10.4,0
+820,2023-12-31,17,Central,Vehicle Theft,1,32,Female,None,18.1,0
+821,2023-01-09,23,Central,Assault,4,34,Female,Firearm,37.8,0
+822,2023-08-31,23,West,Assault,3,45,Male,Blunt Object,25.4,0
+823,2023-02-19,16,West,Theft,4,33,Male,None,19.1,0
+824,2023-08-26,23,West,Fraud,-1,58,Other,None,17.9,1
+825,2023-08-16,15,North,Burglary,3,32,Female,None,15.1,0
+826,2023-02-03,23,East,Vehicle Theft,3,31,Female,None,28.5,0
+827,2023-09-06,11,East,Assault,4,32,Male,None,21.3,0
+828,2023-11-24,23,North,Robbery,-1,17,Male,Knife,6.2,0
+829,2023-11-12,17,Central,Burglary,4,21,Female,None,8.3,0
+830,2023-01-11,13,West,Theft,1,27,Female,None,19.4,0
+831,2023-03-31,18,Central,Fraud,3,49,Male,None,7.5,0
+832,2023-03-29,21,South,Assault,4,34,Female,None,15.4,1
+833,2023-06-15,16,South,Robbery,4,28,Female,Knife,22.2,0
+834,2023-02-22,22,East,Drug Offence,2,50,,None,,1
+835,2023-11-08,16,Central,Drug Offence,4,54,Male,None,6.8,1
+836,2023-10-11,23,East,Vehicle Theft,4,50,Female,None,,0
+837,2023-10-23,22,Central,Theft,5,23,Female,None,18.4,0
+838,2023-03-14,19,East,Vandalism,2,28,Male,None,35.7,0
+839,2023-01-06,16,Central,Vehicle Theft,2,58,Female,None,13.8,1
+840,2023-11-29,20,East,Assault,2,37,Female,Knife,22.6,0
+841,2023-04-16,22,East,Theft,2,31,Female,None,18.2,0
+842,2023-08-28,23,Central,Vehicle Theft,2,43,Male,None,10.1,0
+843,2023-11-28,23,Central,Assault,1,47,Female,Blunt Object,22.7,1
+844,2023-01-14,23,East,Robbery,2,27,Male,Blunt Object,5.2,0
+845,2023-01-02,23,CENTRAL,Drug Offence,3,37,Male,None,21.9,0
+846,2023-01-02,22,Central,Vandalism,2,46,Male,None,18.8,0
+847,2023-02-27,22,North,Assault,5,19,Male,Firearm,10.7,0
+848,2023-01-19,23,West,Burglary,3,34,Male,None,7.9,1
+849,2023-10-27,13,South,Assault,4,20,Male,None,11.2,1
+850,2023-08-10,16,North,Theft,3,21,Female,None,9.7,0
+851,2023-12-24,16,West,Fraud,4,27,Male,None,12.6,0
+852,2023-10-20,23,North,Vehicle Theft,3,,Other,None,11.8,1
+853,2023-12-18,18,North,Burglary,4,30,Male,None,10.7,0
+854,2023-03-29,20,North,Burglary,3,26,Female,None,5.1,0
+855,2023-04-16,23,North,Vehicle Theft,3,35,Female,None,7.2,0
+856,2023-11-07,23,North,Theft,3,,Female,None,24.6,0
+857,2023-03-31,18,EAST,Robbery,2,40,Female,None,10.9,1
+858,2023-01-21,15,Central,Assault,3,49,Female,Firearm,12.7,0
+859,2023-09-02,23,East,Vandalism,5,33,Male,None,11.5,0
+860,2023-10-20,23,Central,Theft,3,31,Male,None,28.9,1
+861,2023-12-20,9,North,Vandalism,3,39,Male,None,9.6,0
+862,2023-12-05,17,Central,Assault,4,16,Male,None,9.2,1
+863,2023-02-13,20,South,Vandalism,4,41,,None,19.0,0
+864,2023-10-09,23,East,Theft,3,74,Male,None,16.0,0
+865,2023-11-05,23,North,Assault,1,32,Female,Blunt Object,19.2,0
+866,2023-09-12,21,Central,Robbery,3,32,Female,Knife,18.6,0
+867,2023-10-27,23,Central,Theft,1,44,Female,None,23.0,0
+868,2023-11-02,19,East,Theft,4,55,Female,None,6.7,0
+869,2023-06-12,15,Central,Theft,3,47,Male,None,18.1,1
+870,2023-01-15,17,East,Burglary,4,16,Male,None,9.2,1
+871,2023-06-16,19,North,Theft,2,41,Female,None,,0
+872,2023-03-15,19,Central,Drug Offence,1,67,Female,None,18.6,0
+873,2023-02-11,8,East,Assault,3,42,Male,None,18.0,0
+874,2023-02-15,17,North,Fraud,3,19,Male,None,14.4,0
+875,2023-09-12,19,Central,Drug Offence,2,38,Male,None,23.2,0
+876,2023-07-04,17,West,Theft,3,17,Male,None,9.3,1
+877,2023-07-17,18,Central,Vandalism,5,50,Male,None,,1
+878,2023-09-29,22,North,Vehicle Theft,4,22,Male,None,13.3,0
+879,2023-07-20,13,North,Vandalism,4,35,Female,None,13.9,1
+880,2023-08-18,9,South,Assault,4,23,Female,None,4.6,0
+881,2023-02-01,17,East,Assault,4,27,Female,Firearm,23.4,0
+882,2023-11-07,23,Central,Theft,3,unknown,Female,None,17.7,0
+883,2023-06-13,23,West,Robbery,1,35,Female,Knife,19.7,0
+884,2023-02-26,23,South,Drug Offence,3,27,Male,None,8.6,0
+885,2023-10-24,10,West,Drug Offence,4,19,Female,None,16.6,1
+886,2023-09-26,18,East,Theft,2,16,Male,None,13.3,0
+887,2023-01-20,21,West,Vandalism,3,18,Female,None,18.1,0
+888,2023-03-12,20,South,Burglary,2,35,Male,None,16.3,0
+889,2023-01-06,22,North,Vehicle Theft,4,47,Female,None,31.7,1
+890,2023-04-09,13,North,Theft,4,27,Female,None,26.8,0
+891,2023-02-06,19,South,Drug Offence,4,54,Male,None,12.5,1
+892,2023-09-17,22,North,Vehicle Theft,3,25,Male,None,18.6,1
+893,2023-07-10,23,East,Theft,3,31,Male,None,12.0,0
+894,2023-12-24,14,Central,Theft,-1,20,Female,None,22.9,0
+895,2023-10-01,17,East,Vehicle Theft,1,,Female,None,13.6,0
+896,2023-08-12,3,Central,Theft,1,61,Male,None,11.1,1
+897,2023-07-05,15,West,Robbery,3,,Female,None,16.5,0
+898,2023-01-20,16,Central,Drug Offence,3,29,Male,None,25.8,0
+899,2023-01-26,13,Central,Robbery,4,50,Male,None,23.8,0
+900,2023-08-13,20,East,Assault,5,16,Male,Knife,11.5,0
+901,2023-01-02,19,East,Assault,5,41,Female,Blunt Object,30.3,1
+902,2023-01-16,5,East,Theft,2,50,Male,None,8.9,1
+903,2023-03-21,20,West,Drug Offence,2,35,Male,None,10.4,0
+904,2023-11-19,13,Central,Burglary,3,41,Male,None,22.5,0
+905,2023-06-17,22,East,Theft,5,57,Female,None,4.2,0
+906,2023-09-16,11,North,Burglary,4,59,Female,None,14.7,1
+907,2023-05-31,19,South,Drug Offence,4,33,Female,None,12.5,0
+908,2023-03-05,17,North,Theft,2,27,Female,None,31.2,1
+909,2023-05-16,21,Central,Vehicle Theft,2,22,Female,None,8.0,0
+910,2023-02-03,20,South,Vandalism,4,47,Male,None,8.5,0
+911,2023-10-09,17,East,Vehicle Theft,2,16,Female,None,33.3,1
+912,2023-03-08,10,Central,Drug Offence,3,,Male,None,12.6,0
+913,2023-05-18,10,West,Vehicle Theft,3,35,Male,None,25.3,0
+914,2023-12-24,15,South,Drug Offence,5,,Male,None,11.5,0
+915,2023-08-05,19,Central,Theft,-1,38,Male,None,10.2,0
+916,2023-06-17,15,South,Fraud,1,67,Female,None,25.9,1
+917,2023-07-18,23,Central,Robbery,3,32,Other,None,37.3,1
+918,2023-10-14,17,Central,Robbery,2,28,Female,Blunt Object,26.9,1
+919,2023-04-03,13,EAST,Vehicle Theft,3,47,Male,None,11.1,0
+920,2023-08-21,17,Central,Drug Offence,3,37,Female,None,14.4,0
+921,2023-11-15,20,Central,Vandalism,-1,53,Female,None,8.7,1
+922,2023-07-28,21,East,Assault,4,36,Male,Blunt Object,9.5,0
+923,2023-06-12,23,Central,Assault,1,31,Female,None,9.3,1
+924,2023-02-22,15,East,Assault,2,16,Female,None,11.7,0
+925,2023-04-01,19,East,Burglary,4,16,Male,None,15.6,0
+926,2023-12-12,22,Central,Assault,2,16,Female,Firearm,14.7,0
+927,2023-07-17,19,South,Theft,1,39,Female,None,20.9,0
+928,2023-04-20,16,Central,Theft,4,16,Male,None,16.0,0
+929,2023-06-02,10,South,Fraud,4,50,Male,None,19.9,0
+930,2023-07-30,16,Central,Assault,3,34,Female,None,21.5,1
+931,2023-07-16,13,West,Drug Offence,1,31,Female,None,11.2,0
+932,2023-09-13,9,Central,Vandalism,4,23,Female,None,13.5,0
+933,2023-04-04,14,East,Theft,1,42,Female,None,56.0,0
+934,2023-08-25,13,Central,Theft,3,24,Female,None,10.7,1
+935,2023-06-11,23,CENTRAL,Theft,2,21,Female,None,20.5,0
+936,2023-12-10,23,North,Drug Offence,2,49,Female,None,,1
+937,2023-02-27,14,South,Theft,2,39,Female,None,21.8,1
+938,2023-02-24,17,West,Robbery,3,,Male,Blunt Object,9.8,0
+939,2023-06-18,8,Central,Drug Offence,2,42,Female,None,15.0,0
+940,2023-07-05,16,CENTRAL,Drug Offence,3,34,Female,None,6.3,1
+941,2023-09-10,21,North,Theft,2,,Female,None,14.2,0
+942,2023-05-28,23,North,Theft,4,23,Female,None,14.4,1
+943,2023-11-30,15,West,Theft,3,61,Female,None,13.2,0
+944,2023-06-23,23,West,Theft,2,26,Male,None,18.2,0
+945,2023-02-17,10,West,Theft,2,54,Male,None,24.8,0
+946,2023-02-13,12,Central,Robbery,1,32,Male,None,8.4,0
+947,2023-12-22,23,North,Drug Offence,3,44,Male,None,13.4,1
+948,2023-02-18,23,East,Robbery,2,44,Male,Knife,6.6,0
+949,2023-12-12,22,North,Vandalism,1,49,Male,None,4.8,1
+950,2023-04-12,19,South,Theft,2,23,Male,None,15.9,0
+951,2023-02-04,6,Central,Fraud,2,48,Male,None,8.1,1
+952,2023-04-22,7,North,Vandalism,5,58,Female,None,14.6,1
+953,2023-08-13,20,West,Vehicle Theft,1,31,Female,None,16.3,0
+954,2023-06-06,17,Central,Drug Offence,1,34,Male,None,5.4,0
+955,2023-10-14,12,West,Burglary,4,27,Male,None,17.5,1
+956,2023-08-12,19,North,Theft,4,29,Male,None,24.3,1
+957,2023-05-27,20,Central,Theft,2,56,Male,None,19.5,0
+958,2023-08-20,23,Central,Assault,2,21,Male,Firearm,8.6,0
+959,2023-12-21,20,Central,Drug Offence,3,22,Male,None,14.2,1
+960,2023-05-31,23,South,Assault,1,55,Male,Knife,15.0,0
+961,2023-02-26,19,Central,Fraud,1,42,Female,None,13.5,0
+962,2023-05-30,18,South,Robbery,2,62,Female,Knife,6.8,0
+963,2023-11-03,23,West,Theft,-1,28,Female,None,9.3,0
+964,2023-03-21,13,NORTH,Burglary,2,36,Male,None,12.9,1
+965,2023-12-13,23,Central,Vandalism,3,25,Male,None,16.1,0
+966,2023-08-03,21,North,Vandalism,4,36,Female,None,10.7,1
+967,2023-08-08,21,East,Assault,5,16,Male,Firearm,2.9,0
+968,2023-04-26,22,South,Theft,2,43,Female,None,4.5,0
+969,2023-12-02,23,Central,Fraud,3,38,Other,None,11.1,0
+970,2023-01-14,23,South,Theft,5,33,Female,None,31.6,0
+971,2023-04-20,9,North,Drug Offence,1,29,Male,None,17.6,1
+972,2023-06-02,23,North,Theft,4,22,Female,None,,0
+973,2023-06-24,17,Central,Theft,2,43,Male,None,9.3,1
+974,2023-06-23,20,West,Assault,3,19,Male,Knife,11.3,0
+975,2023-02-23,11,Central,Robbery,3,41,Male,Knife,4.3,0
+976,2023-03-24,22,Central,Assault,2,61,Female,None,8.9,0
+977,2023-02-04,15,Central,Assault,2,53,Female,Firearm,17.1,1
+978,2023-07-28,20,South,Drug Offence,3,,Male,None,16.0,0
+979,2023-05-09,17,North,Assault,4,27,,None,10.2,0
+980,2023-07-26,23,Central,Assault,3,39,Female,Knife,13.5,0
+981,2023-08-04,23,North,Assault,3,33,Female,Firearm,14.7,0
+982,2023-09-14,19,South,Theft,3,unknown,Male,None,10.5,0
+983,2023-07-19,19,North,Vandalism,2,,Male,None,18.1,0
+984,2023-08-25,17,West,Theft,4,34,Female,None,15.8,1
+985,2023-08-03,23,North,Vandalism,4,59,Female,None,11.6,0
+986,2023-08-27,17,Central,Theft,5,31,Female,None,7.0,0
+987,2023-08-14,16,West,Drug Offence,2,49,Male,None,11.1,0
+988,2023-04-26,23,East,Assault,2,18,Male,Knife,10.7,1
+989,2023-03-31,16,North,Vehicle Theft,4,21,Male,None,10.2,0
+990,2023-10-15,19,East,Assault,4,43,Male,Knife,5.5,0
+991,2023-05-06,10,South,Theft,2,48,Female,None,27.5,1
+992,2023-07-20,23,North,Vehicle Theft,2,22,Male,None,26.8,0
+993,2023-03-13,23,East,Vandalism,3,34,Female,None,13.3,0
+994,2023-06-07,23,East,Fraud,2,16,Female,None,16.1,0
+995,2023-07-13,23,North,Assault,2,32,Other,Firearm,17.9,0
+996,2023-08-17,14,South,Vandalism,3,unknown,Female,None,13.4,1
+997,2023-07-12,20,North,Vehicle Theft,4,28,Female,None,16.7,1
+998,2023-05-12,13,Central,Vandalism,2,31,Male,None,19.2,1
+999,2023-12-18,18,West,Burglary,1,19,Male,None,15.5,1
+1000,2023-07-07,23,South,Vandalism,1,26,Male,None,20.9,1
+522,2023-02-23,23,Central,Fraud,2,25,Male,None,15.0,0
+738,2023-05-02,18,East,Assault,3,25,Male,Firearm,6.3,1
+741,2023-10-26,16,West,Vehicle Theft,2,26,Male,None,18.5,0
+661,2023-03-06,21,Central,Theft,-1,unknown,Female,None,14.7,0
+412,2023-03-25,15,West,Vehicle Theft,2,,Female,None,14.7,0
+679,2023-07-10,22,Central,Theft,3,,Female,None,29.3,0
+627,2023-05-04,12,Central,Assault,3,30,Male,Knife,16.4,0
+514,2023-10-26,15,Central,Drug Offence,5,18,Male,None,21.6,0
+860,2023-10-20,23,Central,Theft,3,31,Male,None,28.9,1
+137,2023-08-09,23,Central,Vandalism,3,56,Female,None,22.7,0
+812,2023-11-17,17,South,Drug Offence,2,30,Female,None,25.8,1
+77,2023-05-01,14,North,Vehicle Theft,4,59,Other,None,11.8,0
+637,2023-03-27,23,South,Assault,4,45,Female,Firearm,7.6,0
+974,2023-06-23,20,West,Assault,3,19,Male,Knife,11.3,0
+939,2023-06-18,8,Central,Drug Offence,2,42,Female,None,15.0,0
+900,2023-08-13,20,East,Assault,5,16,Male,Knife,11.5,0
+281,2023-04-11,14,South,Burglary,2,58,Male,None,31.2,0
+884,2023-02-26,23,South,Drug Offence,3,27,Male,None,8.6,0
+762,2023-07-21,20,North,Assault,2,16,Female,Knife,19.4,0
+320,2023-10-08,13,West,Burglary,4,,Male,None,22.9,0
